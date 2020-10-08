@@ -1,27 +1,32 @@
-# Data
+# MAG data and Schema
+Microsoft's official schema: https://docs.microsoft.com/en-us/academic-services/graph/reference-data-schema#papers
+
+MAG unique affiliation yearly summary table:
 - /N/project/iuni_cadre/Adam/MAGinsititutionMAGyear.csv
 
 | Column|Description|
 |----------------------	|-------------------------------------------------------------------------------------------------------------------------------------------|
 | AffiliationId       	| MAG unique affiliation IDs |
-| Year       	| Year of the published items |
-| affiliationNames     	| MAG affiliationNames |
-| GRIDids       	| GRIDids for recorresponding MAG affiliation, delaminated list|
-| SSdois         	| doi from Semantic Scholar, might have multiple matches|
-| SSauthorNameList     	| Semantic Scholar author names, delaminated list|
-| SSauthorIDList        | Semantic Scholar author ids, ordered, , delaminated list|
-| SSrefList        	| Semantic Scholar references |
-| ID_researcher       	| Ground truth author id from Vincent's data ,delaminated list |        
-| Author_name       	| Author names from Vincent's data, delaminated list |  
-| Author_order       	| Author orders from Vincent's data, (matched with ID_researcher, Author_name,  might have missing authors for each paper), delaminated list |  
+| Year       	        | Year of the published items |
+| displayName     	| MAG affiliation DisplayName |
+| normalizedName     	| MAG affiliation NormalizedName |
+| wiki                  | MAG affiliation wikipedia link |
+| paperTotal            | MAG affiliation paper count in all of MAG |
+| citationTotal         | MAG affiliation citation count in all of MAG |
+| estimatedCitationTotal| MAG affiliation citation count in raw text (beyond MAG) |
+| Iso3166Code       	| MAG Iso3166Code for recorresponding MAG affiliation |
+| Latitude       	| MAG Latitude for recorresponding MAG affiliation |
+| Longitude       	| MAG Longitude for recorresponding MAG affiliation |
+| GRIDid         	| GRIDids for recorresponding MAG affiliation |
+| paperTotalInt         | MAG affiliation paper (more than 2 authors with different Iso3166Code) count in all of MAG |
+| citationTotalInt      | MAG affiliation citation (more than 2 authors with different Iso3166Code) count in all of MAG |
+| estimatedCitationTotalInt | MAG affiliation citation (more than 2 authors with different Iso3166Code) count in raw text (beyond MAG) |
+
+# Web of Science institutions data
+https://github.com/iuni-cadre/Fellow5-flight-collaboration/blob/master/WoSinstEnhanced.csv
+
+There are 5805 total unique institutions identified by WoS, ordered by their number of appearances (each institution could have more than 1 appearance in a paper). You can further filter down the number for geo-coding purposes. I chose enhanced institutions with more than 2k appearances because large research bodies like Max Planck Society appear as different entities and individual locations often have less than 5k appearances. The situation varies, however, Polish Academy of Sciences appear as a single entity with 50k+ appearances.
+
+I also compared with our previous approach, where only city+state+country combinations are considered. There are 524170 unique cities compared to 968957 unique institutions. When filtered by at least 2k appearances, there are 3790 cities compared to 5805 institutions. It seems the numbers are of the same orders of magnitude and we could go either way. Let me know if you want the city information for geo-coding.
 
 
-
-# Database
-- data/wos-citation.db
-   - table name: data
-      - columns: citing (WoS UID), cited (WoS UID)
-- [data/wos-author-name-disambiguation-data.db](https://github.com/iuni-cadre/WoS-disambiguation/wiki/SQL-database-for-author-name-disambiguation)
-
-# Web of Science Schema
-https://github.com/iuni-cadre/DataPipelineAndProvenanceForCADRE/blob/master/wosParseYan/WOS_TabDelimitedFields.csv
