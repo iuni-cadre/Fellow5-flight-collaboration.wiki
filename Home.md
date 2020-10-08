@@ -4,7 +4,7 @@ Microsoft's official schema: https://docs.microsoft.com/en-us/academic-services/
 MAG unique affiliation yearly summary table:
 - /N/project/iuni_cadre/Adam/MAGinsititutionMAGyear.csv
 
-The paper filtering criteria include: year 1989-2017, journal, conference and book chapters, one instance of publication per "publication family".
+The paper filtering criteria include: year 1989-2017, journal, conference and book chapters, one instance of publication per "publication family". The column schema is as follows:
 
 | Column|Description|
 |----------------------	|-------------------------------------------------------------------------------------------------------------------------------------------|
