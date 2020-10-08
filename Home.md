@@ -4,6 +4,8 @@ Microsoft's official schema: https://docs.microsoft.com/en-us/academic-services/
 MAG unique affiliation yearly summary table:
 - /N/project/iuni_cadre/Adam/MAGinsititutionMAGyear.csv
 
+The paper filtering criteria include: year 1989-2017, journal, conference and book chapters, one instance of publication per "publication family".
+
 | Column|Description|
 |----------------------	|-------------------------------------------------------------------------------------------------------------------------------------------|
 | AffiliationId       	| MAG unique affiliation IDs |
@@ -11,14 +13,14 @@ MAG unique affiliation yearly summary table:
 | displayName     	| MAG affiliation DisplayName |
 | normalizedName     	| MAG affiliation NormalizedName |
 | wiki                  | MAG affiliation wikipedia link |
-| paperTotal            | MAG affiliation paper count in all of MAG |
+| paperTotal            | MAG affiliation paper count inside filtered MAG |
 | citationTotal         | MAG affiliation citation count in all of MAG |
 | estimatedCitationTotal| MAG affiliation citation count in raw text (beyond MAG) |
 | Iso3166Code       	| MAG Iso3166Code for recorresponding MAG affiliation |
 | Latitude       	| MAG Latitude for recorresponding MAG affiliation |
 | Longitude       	| MAG Longitude for recorresponding MAG affiliation |
 | GRIDid         	| GRIDids for recorresponding MAG affiliation |
-| paperTotalInt         | MAG affiliation paper (more than 2 authors with different Iso3166Code) count in all of MAG |
+| paperTotalInt         | MAG affiliation paper (more than 2 authors with different Iso3166Code) count in filtered MAG |
 | citationTotalInt      | MAG affiliation citation (more than 2 authors with different Iso3166Code) count in all of MAG |
 | estimatedCitationTotalInt | MAG affiliation citation (more than 2 authors with different Iso3166Code) count in raw text (beyond MAG) |
 
