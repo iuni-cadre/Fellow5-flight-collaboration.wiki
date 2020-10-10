@@ -2,7 +2,7 @@
 Microsoft's official schema: https://docs.microsoft.com/en-us/academic-services/graph/reference-data-schema#papers
 
 MAG unique affiliation yearly summary table (based on MAG-2020-09-01):
-- /N/project/iuni_cadre/Adam/MAGinsititutionMAGyear.csv
+- /N/project/iuni_cadre/Adam/MAGinsititutionYear.csv
 
 The paper filtering criteria include: year 1989-2017, journal, conference and book chapters, one instance of publication per "publication family". The column schema is as follows:
 
@@ -23,6 +23,16 @@ The paper filtering criteria include: year 1989-2017, journal, conference and bo
 | paperTotalInt         | MAG affiliation paper (more than 2 authors with different Iso3166Code) count in filtered MAG |
 | citationTotalInt      | MAG affiliation citation (more than 2 authors with different Iso3166Code) count in all of MAG |
 | estimatedCitationTotalInt | MAG affiliation citation (more than 2 authors with different Iso3166Code) count in raw text (beyond MAG) |
+
+MAG unique affiliation yearly collaboration table (based on MAG-2020-09-01):
+- /N/project/iuni_cadre/Adam/MAGinsititutionPair.csv
+
+| Column|Description|
+|----------------------	|-------------------------------------------------------------------------------------------------------------------------------------------|
+| Affiliation[0]       	| MAG unique affiliation IDs (refer to the summary table) |
+| Affiliation[1]        | MAG unique affiliation IDs (refer to the summary table) |
+| Year           	| Year of the published items counted |
+| paperCount           	| Number of unique MAG paper between the affiliations in the given year |
 
 # Web of Science institutions data
 https://github.com/iuni-cadre/Fellow5-flight-collaboration/blob/master/WoSinstEnhanced.csv
