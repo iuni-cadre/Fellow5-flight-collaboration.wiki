@@ -34,6 +34,18 @@ MAG unique affiliation yearly collaboration table (based on MAG-2020-09-01):
 | Year           	| Year of the published items counted |
 | paperCount           	| Number of unique MAG paper between the affiliations in the given year |
 
+MAG unique affiliation citation table for year 1989 (citation window 1989-1992) and year 2014 (citation window 2014-2017) (based on MAG-2020-09-01):
+- /N/project/iuni_cadre/Adam/MAGinsititutionCitation1989.csv
+
+- /N/project/iuni_cadre/Adam/MAGinsititutionCitation2017.csv
+
+| Column|Description|
+|----------------------	|-------------------------------------------------------------------------------------------------------------------------------------------|
+| citedAffiliationId   	| MAG unique affiliation IDs of the cited paper (refer to the summary table) |
+| citingAffiliationId   | MAG unique affiliation IDs of the citing paper (refer to the summary table) |
+| citationCount         | Number of unique MAG paper cited between the affiliations |
+
+
 # Web of Science institutions data
 https://github.com/iuni-cadre/Fellow5-flight-collaboration/blob/master/WoSinstEnhanced.csv
 
