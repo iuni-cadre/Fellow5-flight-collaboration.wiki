@@ -36,8 +36,10 @@ MAG unique affiliation yearly collaboration table (based on MAG-2020-09-01):
 
 MAG unique affiliation citation table for year 1989 (citation window 1989-1992) and year 2014 (citation window 2014-2017) (based on MAG-2020-09-01):
 - /N/project/iuni_cadre/Adam/MAGinsititutionCitation1989.csv
+- /N/project/iuni_cadre/Adam/MAGinsititutionCitation1989self.csv (self citations only, defined as identical affiliation list)
 
 - /N/project/iuni_cadre/Adam/MAGinsititutionCitation2017.csv
+- /N/project/iuni_cadre/Adam/MAGinsititutionCitation1989self.csv (self citations only, defined as identical affiliation list)
 
 | Column|Description|
 |----------------------	|-------------------------------------------------------------------------------------------------------------------------------------------|
