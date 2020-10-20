@@ -47,6 +47,15 @@ MAG unique affiliation citation table for year 1989 (citation window 1989-1992) 
 | citingAffiliationId   | MAG unique affiliation IDs of the citing paper (refer to the summary table) |
 | citationCount         | Number of unique MAG paper cited between the affiliations |
 
+MAG papers yearly count table (based on MAG-2020-09-01):
+- /N/project/iuni_cadre/Adam/paperIntCollabYear.csv (Many mag paper have no affiliation data thus paperTotal > paperTotalInt+paperTotalDomestic) 
+
+| Column|Description|
+|----------------------	|-------------------------------------------------------------------------------------------------------------------------------------------|
+| Year      	    | Year of the published items counted |
+| paperTotal        | Count of MAG unique paper IDs (after removal of duplicate records in the same paper family) |
+| paperTotalInt     | Count of MAG unique paper IDs between the affiliations in different countries |
+| paperTotalDomestic| Count of MAG unique paper IDs between the affiliations in the same countries  |
 
 # Web of Science institutions data
 https://github.com/iuni-cadre/Fellow5-flight-collaboration/blob/master/WoSinstEnhanced.csv
