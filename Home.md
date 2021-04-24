@@ -39,7 +39,7 @@ MAG unique affiliation citation table for year 1989 (citation window 1989-1992) 
 - /N/project/iuni_cadre/Adam/MAGinsititutionCitation1989self.csv (self citations only, defined as identical affiliation list)
 
 - /N/project/iuni_cadre/Adam/MAGinsititutionCitation2017.csv
-- /N/project/iuni_cadre/Adam/MAGinsititutionCitation1989self.csv (self citations only, defined as identical affiliation list)
+- /N/project/iuni_cadre/Adam/MAGinsititutionCitation2017self.csv (self citations only, defined as identical affiliation list)
 
 | Column|Description|
 |----------------------	|-------------------------------------------------------------------------------------------------------------------------------------------|
